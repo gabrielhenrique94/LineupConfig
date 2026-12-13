@@ -1,127 +1,397 @@
 {
   "version": 3,
-  "title": "Festival Submundo 808 '26",
-  "lineupColors": {
-    "light": {
-      "primary": "#2647A6",
-      "onPrimary": "#FFFFFF",
-      "primaryContainer": "#DCE4FF",
-      "onPrimaryContainer": "#0E1E54",
-      "secondary": "#4A556E",
-      "onSecondary": "#FFFFFF",
-      "secondaryContainer": "#E4E9F4",
-      "onSecondaryContainer": "#172036",
-      "tertiary": "#C97A00",
-      "onTertiary": "#FFFFFF",
-      "backgroundColor": "#F4F6FA",
-      "fontColor": "#141926",
-      "cardFontColor": "#111622",
-      "surface": "#FFFFFF",
-      "onSurface": "#141926",
-      "surfaceVariant": "#E9EEF7",
-      "onSurfaceVariant": "#4A546B",
-      "outline": "#727D96",
-      "outlineVariant": "#D0D7E6",
-      "error": "#B3261E",
-      "onError": "#FFFFFF",
-      "errorContainer": "#F9DEDC",
-      "onErrorContainer": "#410E0B",
-      "favoriteColor": "#C97A00",
-      "currentTimeColor": "#E04838"
-    },
-    "dark": {
-      "primary": "#8EA4FF",
-      "onPrimary": "#0D183D",
-      "primaryContainer": "#22305A",
-      "onPrimaryContainer": "#DCE4FF",
-      "secondary": "#AAB7D4",
-      "onSecondary": "#141D33",
-      "secondaryContainer": "#20293E",
-      "onSecondaryContainer": "#DCE3F4",
-      "tertiary": "#F7B93E",
-      "onTertiary": "#2B1C00",
-      "backgroundColor": "#0E121B",
-      "fontColor": "#E8ECF5",
-      "cardFontColor": "#F0F3FA",
-      "surface": "#151B27",
-      "onSurface": "#E8ECF5",
-      "surfaceVariant": "#1E2636",
-      "onSurfaceVariant": "#A9B4CC",
-      "outline": "#6B7894",
-      "outlineVariant": "#283248",
-      "error": "#FFB4AB",
-      "onError": "#690005",
-      "errorContainer": "#4A1B1E",
-      "onErrorContainer": "#FFDAD6",
-      "favoriteColor": "#F7B93E",
-      "currentTimeColor": "#E04838"
-    }
-  },
-  "notifications": {
-    "minReminderMinutes": 5,
-    "maxReminderMinutes": 60,
-    "maxRemindersPerSet": 2,
-    "defaultReminderMinutes": 15,
-    "maxSetStartAlarms": 200,
-    "suggestedTimes": [
-      15,
-      30,
-      10,
-      45,
-      5,
-      60
-    ]
-  },
-  "daySplit": {
-    "enabled": false,
-    "dayStartHour": "06:00",
-    "dayEndHour": "04:00"
-  },
-  "updates": {
-    "versionsUrl": "",
-    "festivalConfigUrl": "",
-    "lineupUrl": ""
-  },
-  "stages": [
+  "sets": [
     {
-      "name": "SUBMUNDO",
-      "displayName": "SUBMUNDO",
-      "primaryColor": "#9FA8DA",
-      "secondaryColor": "#7986CB",
-      "accentColor": "#3F51B5",
-      "darkPrimaryColor": "#343D70",
-      "darkSecondaryColor": "#29305A",
-      "darkAccentColor": "#8C9EFF"
+      "id": 1,
+      "name": "CAIS NIARA",
+      "stage": "SUBMUNDO",
+      "start": "2026-12-12T16:00:00",
+      "end": "2026-12-12T16:50:00"
     },
     {
-      "name": "FLUXO",
-      "displayName": "FLUXO",
-      "primaryColor": "#FFCCBC",
-      "secondaryColor": "#FFAB91",
-      "accentColor": "#E64A19",
-      "darkPrimaryColor": "#5D2D21",
-      "darkSecondaryColor": "#4B2319",
-      "darkAccentColor": "#FF8A65"
+      "id": 2,
+      "name": "PLEBEU B2B GABREULS",
+      "stage": "SUBMUNDO",
+      "start": "2026-12-12T16:50:00",
+      "end": "2026-12-12T17:40:00"
     },
     {
-      "name": "RUA",
-      "displayName": "RUA",
-      "primaryColor": "#B2DFDB",
-      "secondaryColor": "#80CBC4",
-      "accentColor": "#00897B",
-      "darkPrimaryColor": "#194B46",
-      "darkSecondaryColor": "#133B37",
-      "darkAccentColor": "#4DB6AC"
+      "id": 3,
+      "name": "TORMENTA",
+      "stage": "SUBMUNDO",
+      "start": "2026-12-12T17:40:00",
+      "end": "2026-12-12T18:30:00"
     },
     {
-      "name": "TOMAHOUSE",
-      "displayName": "TOMAHOUSE",
-      "primaryColor": "#FFE082",
-      "secondaryColor": "#FFD54F",
-      "accentColor": "#F9A825",
-      "darkPrimaryColor": "#574113",
-      "darkSecondaryColor": "#46340F",
-      "darkAccentColor": "#FFCA28"
+      "id": 4,
+      "name": "SATI MARCONEX",
+      "stage": "SUBMUNDO",
+      "start": "2026-12-12T18:30:00",
+      "end": "2026-12-12T19:20:00"
+    },
+    {
+      "id": 5,
+      "name": "RAMEMES",
+      "stage": "SUBMUNDO",
+      "start": "2026-12-12T19:20:00",
+      "end": "2026-12-12T20:10:00"
+    },
+    {
+      "id": 6,
+      "name": "LEO DA 17",
+      "stage": "SUBMUNDO",
+      "start": "2026-12-12T20:10:00",
+      "end": "2026-12-12T21:00:00"
+    },
+    {
+      "id": 7,
+      "name": "RAY B2B RD DA DZ7",
+      "stage": "SUBMUNDO",
+      "start": "2026-12-12T21:00:00",
+      "end": "2026-12-12T21:50:00"
+    },
+    {
+      "id": 8,
+      "name": "CLEI",
+      "stage": "SUBMUNDO",
+      "start": "2026-12-12T21:50:00",
+      "end": "2026-12-12T22:40:00"
+    },
+    {
+      "id": 9,
+      "name": "CHRISTOPHER LUZ",
+      "stage": "SUBMUNDO",
+      "start": "2026-12-12T22:40:00",
+      "end": "2026-12-12T23:35:00"
+    },
+    {
+      "id": 10,
+      "name": "PETRUS",
+      "stage": "SUBMUNDO",
+      "start": "2026-12-12T23:35:00",
+      "end": "2026-12-13T00:30:00"
+    },
+    {
+      "id": 11,
+      "name": "TH4YS",
+      "stage": "SUBMUNDO",
+      "start": "2026-12-13T00:30:00",
+      "end": "2026-12-13T01:25:00"
+    },
+    {
+      "id": 12,
+      "name": "KENAN E KEL",
+      "stage": "SUBMUNDO",
+      "start": "2026-12-13T01:25:00",
+      "end": "2026-12-13T02:20:00"
+    },
+    {
+      "id": 13,
+      "name": "GP DA ZL",
+      "stage": "SUBMUNDO",
+      "start": "2026-12-13T02:20:00",
+      "end": "2026-12-13T03:15:00"
+    },
+    {
+      "id": 14,
+      "name": "CLEMENTAUM",
+      "stage": "SUBMUNDO",
+      "start": "2026-12-13T03:15:00",
+      "end": "2026-12-13T04:10:00"
+    },
+    {
+      "id": 15,
+      "name": "BRUM B2B DAY DO CARMO",
+      "stage": "SUBMUNDO",
+      "start": "2026-12-13T04:10:00",
+      "end": "2026-12-13T05:00:00"
+    },
+    {
+      "id": 16,
+      "name": "BLACKAT",
+      "stage": "FLUXO",
+      "start": "2026-12-12T17:00:00",
+      "end": "2026-12-12T17:50:00"
+    },
+    {
+      "id": 17,
+      "name": "LETTS",
+      "stage": "FLUXO",
+      "start": "2026-12-12T17:50:00",
+      "end": "2026-12-12T18:40:00"
+    },
+    {
+      "id": 18,
+      "name": "GAB B2B KOHURU",
+      "stage": "FLUXO",
+      "start": "2026-12-12T18:40:00",
+      "end": "2026-12-12T19:30:00"
+    },
+    {
+      "id": 19,
+      "name": "PÉTALA B2B LAVS",
+      "stage": "FLUXO",
+      "start": "2026-12-12T19:30:00",
+      "end": "2026-12-12T20:20:00"
+    },
+    {
+      "id": 20,
+      "name": "RAFAEL ROSA",
+      "stage": "FLUXO",
+      "start": "2026-12-12T20:20:00",
+      "end": "2026-12-12T21:10:00"
+    },
+    {
+      "id": 21,
+      "name": "+1 BAILE",
+      "stage": "FLUXO",
+      "start": "2026-12-12T21:10:00",
+      "end": "2026-12-12T22:00:00"
+    },
+    {
+      "id": 22,
+      "name": "MISSIATTO",
+      "stage": "FLUXO",
+      "start": "2026-12-12T22:00:00",
+      "end": "2026-12-12T22:50:00"
+    },
+    {
+      "id": 23,
+      "name": "DEEKAPZ",
+      "stage": "FLUXO",
+      "start": "2026-12-12T22:50:00",
+      "end": "2026-12-12T23:45:00"
+    },
+    {
+      "id": 24,
+      "name": "CAIO PRINCE",
+      "stage": "FLUXO",
+      "start": "2026-12-12T23:45:00",
+      "end": "2026-12-13T00:40:00"
+    },
+    {
+      "id": 25,
+      "name": "TRESK",
+      "stage": "FLUXO",
+      "start": "2026-12-13T00:40:00",
+      "end": "2026-12-13T01:35:00"
+    },
+    {
+      "id": 26,
+      "name": "NOVIN",
+      "stage": "FLUXO",
+      "start": "2026-12-13T01:35:00",
+      "end": "2026-12-13T02:30:00"
+    },
+    {
+      "id": 27,
+      "name": "MU540",
+      "stage": "FLUXO",
+      "start": "2026-12-13T02:30:00",
+      "end": "2026-12-13T03:25:00"
+    },
+    {
+      "id": 28,
+      "name": "MAGIA",
+      "stage": "FLUXO",
+      "start": "2026-12-13T03:25:00",
+      "end": "2026-12-13T04:20:00"
+    },
+    {
+      "id": 29,
+      "name": "SHOWCASE RITMO DELAS",
+      "stage": "FLUXO",
+      "start": "2026-12-13T04:20:00",
+      "end": "2026-12-13T05:15:00"
+    },
+    {
+      "id": 30,
+      "name": "BRUNO PRADO",
+      "stage": "FLUXO",
+      "start": "2026-12-13T05:15:00",
+      "end": "2026-12-13T06:00:00"
+    },
+    {
+      "id": 31,
+      "name": "DOROM B2B PEDRO NEVES",
+      "stage": "RUA",
+      "start": "2026-12-12T18:00:00",
+      "end": "2026-12-12T18:45:00"
+    },
+    {
+      "id": 32,
+      "name": "MAJESTADE BABILONIA",
+      "stage": "RUA",
+      "start": "2026-12-12T18:45:00",
+      "end": "2026-12-12T19:30:00"
+    },
+    {
+      "id": 33,
+      "name": "LARA SANCHES B2B THR",
+      "stage": "RUA",
+      "start": "2026-12-12T19:30:00",
+      "end": "2026-12-12T20:15:00"
+    },
+    {
+      "id": 34,
+      "name": "KEU B2B JLZ",
+      "stage": "RUA",
+      "start": "2026-12-12T20:15:00",
+      "end": "2026-12-12T21:00:00"
+    },
+    {
+      "id": 35,
+      "name": "FRESHPRINCEDABAHIA",
+      "stage": "RUA",
+      "start": "2026-12-12T21:00:00",
+      "end": "2026-12-12T21:45:00"
+    },
+    {
+      "id": 36,
+      "name": "THIAGO MARTINS",
+      "stage": "RUA",
+      "start": "2026-12-12T21:45:00",
+      "end": "2026-12-12T22:30:00"
+    },
+    {
+      "id": 37,
+      "name": "YURI DIMC B2B CLANDESTINA",
+      "stage": "RUA",
+      "start": "2026-12-12T22:30:00",
+      "end": "2026-12-12T23:15:00"
+    },
+    {
+      "id": 38,
+      "name": "ALEXIA B2B TURIN",
+      "stage": "RUA",
+      "start": "2026-12-12T23:15:00",
+      "end": "2026-12-13T00:00:00"
+    },
+    {
+      "id": 39,
+      "name": "RUGAL",
+      "stage": "RUA",
+      "start": "2026-12-13T00:00:00",
+      "end": "2026-12-13T00:45:00"
+    },
+    {
+      "id": 40,
+      "name": "PABLO RB B2B NATHAN RV",
+      "stage": "RUA",
+      "start": "2026-12-13T00:45:00",
+      "end": "2026-12-13T01:30:00"
+    },
+    {
+      "id": 41,
+      "name": "TRINDADE",
+      "stage": "RUA",
+      "start": "2026-12-13T01:30:00",
+      "end": "2026-12-13T02:15:00"
+    },
+    {
+      "id": 42,
+      "name": "OS MENINO DA UMBRELLA",
+      "stage": "RUA",
+      "start": "2026-12-13T02:15:00",
+      "end": "2026-12-13T03:00:00"
+    },
+    {
+      "id": 43,
+      "name": "IRMAOS METRALHA",
+      "stage": "RUA",
+      "start": "2026-12-13T03:00:00",
+      "end": "2026-12-13T03:45:00"
+    },
+    {
+      "id": 44,
+      "name": "RAFINHA DZ7 B2B MUTTLEY",
+      "stage": "RUA",
+      "start": "2026-12-13T03:45:00",
+      "end": "2026-12-13T04:30:00"
+    },
+    {
+      "id": 45,
+      "name": "PEDRO BALA B2B JEJE DA ZS",
+      "stage": "RUA",
+      "start": "2026-12-13T04:30:00",
+      "end": "2026-12-13T05:15:00"
+    },
+    {
+      "id": 46,
+      "name": "MAVI B2B KAIM",
+      "stage": "RUA",
+      "start": "2026-12-13T05:15:00",
+      "end": "2026-12-13T06:00:00"
+    },
+    {
+      "id": 47,
+      "name": "CHEDIAK",
+      "stage": "TOMAHOUSE",
+      "start": "2026-12-12T18:00:00",
+      "end": "2026-12-12T19:05:00"
+    },
+    {
+      "id": 48,
+      "name": "ALIRIO",
+      "stage": "TOMAHOUSE",
+      "start": "2026-12-12T19:05:00",
+      "end": "2026-12-12T20:10:00"
+    },
+    {
+      "id": 49,
+      "name": "BASSAN",
+      "stage": "TOMAHOUSE",
+      "start": "2026-12-12T20:10:00",
+      "end": "2026-12-12T21:15:00"
+    },
+    {
+      "id": 50,
+      "name": "D.SILVESTRE",
+      "stage": "TOMAHOUSE",
+      "start": "2026-12-12T21:15:00",
+      "end": "2026-12-12T22:20:00"
+    },
+    {
+      "id": 51,
+      "name": "BADSISTA",
+      "stage": "TOMAHOUSE",
+      "start": "2026-12-12T22:20:00",
+      "end": "2026-12-12T23:40:00"
+    },
+    {
+      "id": 52,
+      "name": "NOVIN B2B CLEI",
+      "stage": "TOMAHOUSE",
+      "start": "2026-12-12T23:40:00",
+      "end": "2026-12-13T01:00:00"
+    },
+    {
+      "id": 53,
+      "name": "VICTOR LOU",
+      "stage": "TOMAHOUSE",
+      "start": "2026-12-13T01:00:00",
+      "end": "2026-12-13T02:35:00"
+    },
+    {
+      "id": 54,
+      "name": "ADAME B2B TOTTEN",
+      "stage": "TOMAHOUSE",
+      "start": "2026-12-13T02:35:00",
+      "end": "2026-12-13T03:55:00"
+    },
+    {
+      "id": 55,
+      "name": "GUSS",
+      "stage": "TOMAHOUSE",
+      "start": "2026-12-13T03:55:00",
+      "end": "2026-12-13T05:00:00"
+    },
+    {
+      "id": 56,
+      "name": "HALC PART. MC ZL",
+      "stage": "TOMAHOUSE",
+      "start": "2026-12-13T05:00:00",
+      "end": "2026-12-13T06:00:00"
     }
   ]
 }
