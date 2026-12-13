@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "title": "Universo Paralelo",
+  "version": 3,
+  "title": "Festival Submundo 808 '26",
   "lineupColors": {
     "light": {
       "primary": "#2647A6",
@@ -63,7 +63,14 @@
     "maxRemindersPerSet": 2,
     "defaultReminderMinutes": 15,
     "maxSetStartAlarms": 200,
-    "suggestedTimes": [15, 30, 10, 45, 5, 60]
+    "suggestedTimes": [
+      15,
+      30,
+      10,
+      45,
+      5,
+      60
+    ]
   },
   "daySplit": {
     "enabled": false,
@@ -77,8 +84,8 @@
   },
   "stages": [
     {
-      "name": "Main Floor",
-      "displayName": "Main Floor",
+      "name": "SUBMUNDO",
+      "displayName": "SUBMUNDO",
       "primaryColor": "#9FA8DA",
       "secondaryColor": "#7986CB",
       "accentColor": "#3F51B5",
@@ -87,8 +94,8 @@
       "darkAccentColor": "#8C9EFF"
     },
     {
-      "name": "303 Stage",
-      "displayName": "303 Stage",
+      "name": "FLUXO",
+      "displayName": "FLUXO",
       "primaryColor": "#FFCCBC",
       "secondaryColor": "#FFAB91",
       "accentColor": "#E64A19",
@@ -97,8 +104,8 @@
       "darkAccentColor": "#FF8A65"
     },
     {
-      "name": "Utopia",
-      "displayName": "Utopia",
+      "name": "RUA",
+      "displayName": "RUA",
       "primaryColor": "#B2DFDB",
       "secondaryColor": "#80CBC4",
       "accentColor": "#00897B",
@@ -107,34 +114,14 @@
       "darkAccentColor": "#4DB6AC"
     },
     {
-      "name": "Surreal apresenta Art Car Ritual",
-      "displayName": "Art Car Ritual",
+      "name": "TOMAHOUSE",
+      "displayName": "TOMAHOUSE",
       "primaryColor": "#FFE082",
       "secondaryColor": "#FFD54F",
       "accentColor": "#F9A825",
       "darkPrimaryColor": "#574113",
       "darkSecondaryColor": "#46340F",
       "darkAccentColor": "#FFCA28"
-    },
-    {
-      "name": "Palco Paralello",
-      "displayName": "Palco Paralello",
-      "primaryColor": "#E1BEE7",
-      "secondaryColor": "#CE93D8",
-      "accentColor": "#8E24AA",
-      "darkPrimaryColor": "#4D265B",
-      "darkSecondaryColor": "#3D1D48",
-      "darkAccentColor": "#CE93D8"
-    },
-    {
-      "name": "Chill Out",
-      "displayName": "Chill Out",
-      "primaryColor": "#BBDEFB",
-      "secondaryColor": "#90CAF9",
-      "accentColor": "#1E88E5",
-      "darkPrimaryColor": "#1D3F61",
-      "darkSecondaryColor": "#16324E",
-      "darkAccentColor": "#64B5F6"
     }
   ]
 }
